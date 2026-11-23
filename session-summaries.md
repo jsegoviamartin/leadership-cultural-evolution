@@ -1,8 +1,8 @@
 # Session summaries
 
-The discussion column records the cultural evolution activities and links to the materials used in class. The [CES resource connections](ces-library-connections.md) give the full citations and describe the adaptations.
+The table describes the cultural evolution activities and links to materials used in class. See the [CES resource connections](ces-library-connections.md) for more on the adaptations.
 
-| Session | Course content | Cultural evolution discussion prompt |
+| Session | Course content | Cultural evolution activity |
 | --- | --- | --- |
 | Introduction and organisational analysis | How organisational goals, participants, structure, tasks and environment shape coordination. [Slides](slides/01-course-introduction.pptx) | |
 | Rational choice and decision-making | Expected utility, March’s logics of consequences and appropriateness, and social dilemmas. [Slides](slides/02-rational-choice.pptx) | In the 2023–24 lab, students played against different computer opponents and discussed how strategies affected cooperation in repeated interactions. [Martin Poulter, *Lessons from the Prisoner’s Dilemma*](https://www.economicsnetwork.ac.uk/archive/poulter/pd.htm)<br><br>Cordes’s CES lecture examines the assumptions behind *homo economicus* and how cultural learning shapes economic decisions. [Cordes, *A Naturalistic Approach to Economics*, Lecture 1](https://drive.google.com/file/d/10gBkbqnvukrvd_oo_Ku4SCw9bAdtmmRl/view)<br><br>**Adapted activity**<br>We discussed Henrich and colleagues’ experiments across 15 small-scale societies. We compared the predictions of the self-interest model with how people actually shared resources and cooperated, and discussed how local norms and institutions could explain the differences across societies. [Henrich et al. (2001), *In Search of Homo Economicus*](https://henrich.fas.harvard.edu/publications/search-homo-economicus-behavioral-experiments-15-small-scale-societies) · [Henrich et al. (2005), *“Economic man” in cross-cultural perspective*](https://coevolution.fas.harvard.edu/sites/g/files/omnuum5841/files/culture_cognition_coevol_lab/files/henrich_et_al_2005.pdf) |
