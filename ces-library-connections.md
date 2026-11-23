@@ -9,6 +9,12 @@ The Leadership Lab incorporated resources from the [CES course catalog](https://
 
 The original courses and full author citations are available through the catalog. [CES Teaching Materials Library](https://culturalevolutionsociety.org/ces-teaching-materials-library/)
 
+## Game theory and the classroom platform
+
+Paul E. Smaldino’s *Modeling Social Behavior* is a Phase 1 Library course (catalog no. 4). Chapter 6, *Cooperation*, examines the Prisoner’s Dilemma and reciprocity, and Chapter 7, *Coordination*, examines coordination and the emergence of norms. [CES catalog entry](https://docs.google.com/spreadsheets/d/1-wrVJIiCZHEbZppXvB8p_14ofjD0vjHZDvbrR2tt_xo/edit#gid=0&range=C4:Q4) · [Book contents](https://press.princeton.edu/books/ebook/9780691224152/modeling-social-behavior-pdf) · [Chapter 6 reciprocity model](https://github.com/psmaldino/modsoc/blob/main/ch06_cooperation/PD_reciprocity.nlogo)
+
+Students used the instructor’s platform in selected game theory activities. Its Prisoner’s Dilemma and Public Goods Game connect strategic choice to the course’s treatment of reciprocity and free-riding. Having students make decisions in the games brings the same questions about incentives and cooperation into a classroom activity. [Game Theory Social Interaction Lab](https://gametheory.socialinteractionlab.org/)
+
 ## Optional exercises from the CES Online Learning Series
 
 These specific exercises complement the Phase 1 course entries above. The Online Learning Series is a separate CES collection.
