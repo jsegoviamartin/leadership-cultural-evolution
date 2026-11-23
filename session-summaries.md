@@ -1,6 +1,6 @@
 # Session summaries
 
-The table describes the cultural evolution activities and links to materials used in class. See the [CES resource connections](ces-library-connections.md) for more on the adaptations.
+The table summarises each lecture’s content, describes the cultural evolution activities, and links to materials used in class. See the [CES resource connections](ces-library-connections.md) for more on the adaptations.
 
 | Session | Course content | Cultural evolution activity |
 | --- | --- | --- |
