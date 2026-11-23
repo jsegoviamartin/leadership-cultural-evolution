@@ -4,14 +4,14 @@ The Leadership Lab incorporated resources from the [CES course catalog](https://
 
 | CES resource and author | Leadership Lab session | How the course used it |
 | --- | --- | --- |
-| *Evolution of Human Societies*, Alex Mesoudi and Tom Currie, University of Exeter (catalog no. 9) | Cognitive biases | The cultural microevolution material framed the discussion of herd behaviour and how others’ choices influence what group members adopt. |
-| *Cultural Evolution*, Paul E. Smaldino, University of California, Merced (catalog no. 5) | Coalitions and cooperation | The session used a repeated-game exercise in Nicky Case’s *The Evolution of Trust* to compare strategies and discuss the conditions under which cooperation persists. |
+| *Evolution of Human Societies*, Alex Mesoudi and Tom Currie, University of Exeter (catalog no. 9) | Cognitive biases | The cultural microevolution material framed the discussion of herd behaviour and how others’ choices influence what group members adopt. [Lecture 6, Cultural Evolution](https://drive.google.com/file/d/1k9RDvTbwW1lj9_IH1RJp5zg0h9l1uiM1/view) · [Lecture 7, Cultural Cognition](https://drive.google.com/file/d/1DWjtO-fFma-JX4Pm6uNmB2YqA10z0T2k/view) |
+| *Cultural Evolution*, Paul E. Smaldino, University of California, Merced (catalog no. 5) | Coalitions and cooperation | Smaldino’s materials framed the discussion of reciprocity. In Nicky Case’s *The Evolution of Trust*, students compared strategies and discussed the conditions under which cooperation persists. [Lecture 8, Cooperation](https://drive.google.com/file/d/12gdWpbUYOWGm9-NBVgp1-W_rIrdscwi_/view) · [CES Library NetLogo reciprocity model](https://drive.google.com/file/d/1Zbrdp0sHTYv5uDu5N-NrF6hhROhNKinO/view) |
 
 The original courses and full author citations are available through the catalog. [CES Teaching Materials Library](https://culturalevolutionsociety.org/ces-teaching-materials-library/)
 
 ## Game theory and the classroom platform
 
-Paul E. Smaldino’s *Modeling Social Behavior* is a Phase 1 Library course (catalog no. 4). Chapter 6, *Cooperation*, examines the Prisoner’s Dilemma and reciprocity, and Chapter 7, *Coordination*, examines coordination and the emergence of norms. [CES catalog entry](https://docs.google.com/spreadsheets/d/1-wrVJIiCZHEbZppXvB8p_14ofjD0vjHZDvbrR2tt_xo/edit#gid=0&range=C4:Q4) · [Book contents](https://press.princeton.edu/books/ebook/9780691224152/modeling-social-behavior-pdf) · [Chapter 6 reciprocity model](https://github.com/psmaldino/modsoc/blob/main/ch06_cooperation/PD_reciprocity.nlogo)
+Paul E. Smaldino’s *Modeling Social Behavior* is a Phase 1 Library course (catalog no. 4). Its cooperation lecture examines the Prisoner’s Dilemma and reciprocity. Its coordination lecture examines the emergence of norms. [Lecture 6, Cooperation](https://drive.google.com/file/d/1WW5qYG5qnHwUJmKbF7WRTN6eBe7Xz-Bm/view) · [Lecture 7, Coordination](https://drive.google.com/file/d/1BeHYHPHDqZ-7qkJUTUCX5mhX2Krld_GB/view)
 
 Students used the instructor’s platform in selected game theory activities. Its Prisoner’s Dilemma and Public Goods Game connect strategic choice to the course’s treatment of reciprocity and free-riding. Having students make decisions in the games brings the same questions about incentives and cooperation into a classroom activity. [Game Theory Social Interaction Lab](https://gametheory.socialinteractionlab.org/)
 
@@ -25,6 +25,7 @@ These specific exercises complement the Phase 1 course entries above. The Online
 
 ## Cultural evolution already in the Leadership Lab syllabus
 
-- Centola, D., and Baronchelli, A. (2015). *The spontaneous emergence of conventions: An experimental study of cultural evolution.* [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC4343158/)
+- Centola, D., and Baronchelli, A. (2015). *The spontaneous emergence of conventions: An experimental study of cultural evolution.* [Article](https://ndg.asc.upenn.edu/wp-content/uploads/2016/04/Centola-Baronchelli-2015-PNAS.pdf)
 - Segovia-Martin, J., and Tamariz, M. (2021). *Synchronising institutions and value systems: A model of opinion dynamics mediated by proportional representation.* [Article](https://doi.org/10.1371/journal.pone.0257525)
-- Nicky Case’s [The Evolution of Trust](https://ncase.me/trust/) is linked in the coalition lecture. It grounds the discussion in repeated strategic interaction. A debrief can then ask what would be needed to show that strategies were socially transmitted.
+- Martin Poulter’s *Lessons from the Prisoner’s Dilemma* supported the repeated-game exercise in the 2023–24 rational-choice lab. [Interactive tutorial](https://www.economicsnetwork.ac.uk/archive/poulter/pd.htm)
+- Nicky Case’s *The Evolution of Trust* supported the coalition lab’s discussion of Copycat and reciprocity. [Interactive exercise](https://ncase.me/trust/)
