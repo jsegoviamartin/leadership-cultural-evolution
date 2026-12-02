@@ -15,8 +15,3 @@ The table summarises each lecture’s content, describes the cultural evolution 
 | Conflict resolution | Cognitive traps in disputes, negotiation, mediation, arbitration, litigation, and dialogue. [Slides](slides/08-conflict-resolution.pptx) | |
 | Institutions, networks and conventions | Network structure, convention formation, and institutional effects on opinions. | In the lab session, we discussed two papers on networks, conventions and opinion dynamics. [Centola and Baronchelli, emergence of conventions](https://ndg.asc.upenn.edu/wp-content/uploads/2016/04/Centola-Baronchelli-2015-PNAS.pdf) · [Segovia-Martin and Tamariz, institutions and opinion dynamics](https://doi.org/10.1371/journal.pone.0257525) |
 
-## Additional topics in the indicative 2023–24 syllabus
-
-- **Diversity.** Compare arguments about when a diversity of problem-solving approaches helps a group. An extension can compare groups that retain alternative approaches with groups that quickly converge.
-- **Economic fables.** Read Ariel Rubinstein and discuss how stylised models simplify decisions. An extension asks students to name one model assumption and propose an observation that could test it.
-- **Project work and presentations.** Teams develop an organisation, explain its decision rules and report on an outreach activity. The [project brief](project-brief.md) includes an optional prompt to make a cultural transmission mechanism explicit.
