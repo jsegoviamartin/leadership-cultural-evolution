@@ -14,6 +14,3 @@ Design the basic structure of an organisation that addresses a practical problem
 
 The recorded presentation guidance assesses the website, outreach activity and presentation for content, development, relevance, functionality and appropriateness. The introduction slides describe the project as 50% of the course assessment for the archived delivery.
 
-## Optional cultural evolution prompt
-
-Choose one practice your organisation wants members to adopt. Explain who learns it from whom, how people encounter it, and what evidence would show that it persists or changes. Describe one alternative explanation, such as a rule imposed by management or a change in incentives. Include a small process diagram or a short observation from the outreach activity where it helps make your case.
