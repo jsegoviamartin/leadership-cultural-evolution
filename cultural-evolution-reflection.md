@@ -2,12 +2,6 @@
 
 Students reflected on how players’ choices affected cooperation in the lab, then applied course ideas to social learning and leadership in groups they knew.
 
-## Reflection prompts
-
-1. Pick a strategy you tried or observed in the lab. How did one player’s move affect the other’s next move? How did that help cooperation continue or break down?
-2. Think of a team, organisation, or community you know. How did a behaviour or rule spread among its members? Use one idea from this course to explain.
-3. How important do you think socially learned information is for leadership or organisational behaviour? Give one example.
-
 ## Handwritten student responses
 
 - [Response 1](reflection-responses/response-01.jpg)
