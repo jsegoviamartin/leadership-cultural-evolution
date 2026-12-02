@@ -5,6 +5,6 @@ This course is taught in the second year of the Master in Collective Intelligenc
 - [Session summaries, slides and cultural evolution activities](session-summaries.md)
 - [CES Teaching Materials Library connections](ces-library-connections.md)
 - [Group project brief and assessment criteria](project-brief.md)
-- [Student project websites](student-projects.md)
+- [Follow-up Lab Activity (Cultural Evolution Reflection)](cultural-evolution-reflection.md)
 
 The course has been taught since 2021 and has gradually incorporated teaching materials from the field of cultural evolution.
