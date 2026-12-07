@@ -7,4 +7,4 @@ This course is taught in the second year of the Master in Collective Intelligenc
 - [Group project brief and assessment criteria](project-brief.md)
 - [Samples of student work](samples-of-student-work.md)
 
-The course has been taught since 2021 and has gradually incorporated teaching materials from the field of cultural evolution.
+
